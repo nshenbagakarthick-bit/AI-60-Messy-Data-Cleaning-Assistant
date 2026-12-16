@@ -1,0 +1,121 @@
+record_id,full_name,phone,email,city,signup_date
+1,Priya   Devi,+91 98765 43210,MARK@EXAMPLE.COM,mumbai,12/05/2024
+2,  aNNa kumAR ,, TEST@EXAMPLE.COM ,banglore,
+3,  aNNa kumAR ,,invalid-email,chenai,12/05/2024
+4,mArK lee, 9876543210 , TEST@EXAMPLE.COM ,Chennai,12/05/2024
+5,  sara khan, 9876543210 , TEST@EXAMPLE.COM ,Delhi,
+6,  aNNa kumAR ,+91 98765 43210,,chenai,
+7,  sara khan, 9876543210 , TEST@EXAMPLE.COM ,Chennai,12/05/2024
+8,  sara khan,+91 98765 43210,priya@example.com,Bengaluru,2024-06-15
+9,  sara khan,(987) 654-3210,,banglore,
+10, JOHN  smith,(987) 654-3210,,Madras,2024-06-15
+11,Priya   Devi,(987) 654-3210,,mumbai,12/05/2024
+12,  sara khan,(987) 654-3210,,Chennai,08/21/2024
+13,  sara khan, 9876543210 ,priya@example.com,Bengaluru,
+14,mArK lee,98765-43210,priya@example.com,Chennai,2024-06-15
+15, JOHN  smith,(987) 654-3210,,banglore,
+16,mArK lee,98765-43210,MARK@EXAMPLE.COM,banglore,
+17,  aNNa kumAR ,(987) 654-3210,,Bengaluru,2024-06-15
+18,Priya   Devi,+91 98765 43210,MARK@EXAMPLE.COM,Bengaluru,12/05/2024
+19,  aNNa kumAR ,,,Delhi,15-07-2024
+20,Priya   Devi,98765-43210,,Bengaluru,
+21,mArK lee,(987) 654-3210, TEST@EXAMPLE.COM ,banglore,08/21/2024
+22,  aNNa kumAR ,(987) 654-3210,priya@example.com,mumbai,
+23,mArK lee,98765-43210,MARK@EXAMPLE.COM,mumbai,15-07-2024
+24,  aNNa kumAR , 9876543210 ,priya@example.com,Chennai,
+25,  aNNa kumAR , 9876543210 , TEST@EXAMPLE.COM ,Chennai,15-07-2024
+26, JOHN  smith,+91 98765 43210,MARK@EXAMPLE.COM,Bengaluru,08/21/2024
+27,  aNNa kumAR ,+91 98765 43210,MARK@EXAMPLE.COM,Bengaluru,
+28,Priya   Devi,+91 98765 43210,MARK@EXAMPLE.COM,Delhi,
+29,Priya   Devi, 9876543210 ,priya@example.com,mumbai,08/21/2024
+30, JOHN  smith,+91 98765 43210, TEST@EXAMPLE.COM ,Chennai,2024-06-15
+31, JOHN  smith,+91 98765 43210, TEST@EXAMPLE.COM ,Bengaluru,
+32, JOHN  smith,98765-43210,priya@example.com,chenai,2024-06-15
+33,mArK lee,,priya@example.com,Madras,
+34,Priya   Devi,+91 98765 43210,,Madras,12/05/2024
+35,mArK lee,,MARK@EXAMPLE.COM,Bengaluru,08/21/2024
+36,mArK lee,(987) 654-3210,MARK@EXAMPLE.COM,mumbai,08/21/2024
+37,  aNNa kumAR ,+91 98765 43210, TEST@EXAMPLE.COM ,Chennai,08/21/2024
+38, JOHN  smith,(987) 654-3210,priya@example.com,Madras,12/05/2024
+39,  aNNa kumAR ,(987) 654-3210,,Chennai,
+40,  aNNa kumAR ,98765-43210,,chenai,12/05/2024
+41, JOHN  smith,,MARK@EXAMPLE.COM,Chennai,15-07-2024
+42,Priya   Devi,,priya@example.com,Bengaluru,12/05/2024
+43,  aNNa kumAR , 9876543210 ,MARK@EXAMPLE.COM,Bengaluru,08/21/2024
+44,Priya   Devi,(987) 654-3210,invalid-email,chenai,15-07-2024
+45,Priya   Devi, 9876543210 ,invalid-email,Madras,12/05/2024
+46, JOHN  smith,,priya@example.com,Chennai,
+47,  aNNa kumAR ,,priya@example.com,mumbai,12/05/2024
+48,Priya   Devi,,priya@example.com,Chennai,15-07-2024
+49, JOHN  smith,,,Delhi,
+50,Priya   Devi,+91 98765 43210,,Delhi,2024-06-15
+51, JOHN  smith, 9876543210 ,invalid-email,Chennai,
+52,mArK lee,98765-43210, TEST@EXAMPLE.COM ,chenai,15-07-2024
+53,mArK lee,98765-43210,invalid-email,mumbai,
+54,Priya   Devi, 9876543210 ,priya@example.com,banglore,12/05/2024
+55, JOHN  smith,(987) 654-3210,invalid-email,Bengaluru,2024-06-15
+56,Priya   Devi,+91 98765 43210,MARK@EXAMPLE.COM,Madras,
+57,  aNNa kumAR , 9876543210 ,priya@example.com,Delhi,12/05/2024
+58,  aNNa kumAR , 9876543210 ,invalid-email,Bengaluru,2024-06-15
+59,mArK lee,98765-43210, TEST@EXAMPLE.COM ,Delhi,08/21/2024
+60,mArK lee, 9876543210 , TEST@EXAMPLE.COM ,mumbai,2024-06-15
+61, JOHN  smith,+91 98765 43210, TEST@EXAMPLE.COM ,Chennai,
+62,mArK lee,+91 98765 43210,,Delhi,
+63,mArK lee,98765-43210,invalid-email,Madras,
+64, JOHN  smith,(987) 654-3210, TEST@EXAMPLE.COM ,Delhi,12/05/2024
+65,  sara khan,+91 98765 43210,MARK@EXAMPLE.COM,Delhi,2024-06-15
+66, JOHN  smith,(987) 654-3210,priya@example.com,Chennai,15-07-2024
+67,  sara khan,+91 98765 43210,,banglore,15-07-2024
+68,  sara khan, 9876543210 ,invalid-email,chenai,15-07-2024
+69,mArK lee,,,Bengaluru,
+70, JOHN  smith,,invalid-email,Madras,
+71,  aNNa kumAR , 9876543210 ,invalid-email,Madras,12/05/2024
+72, JOHN  smith,+91 98765 43210,invalid-email,Bengaluru,
+73,  aNNa kumAR ,, TEST@EXAMPLE.COM ,banglore,
+74,  sara khan,,MARK@EXAMPLE.COM,Delhi,12/05/2024
+75,  sara khan,(987) 654-3210,invalid-email,Chennai,15-07-2024
+76,  aNNa kumAR ,(987) 654-3210,,Bengaluru,
+77,  aNNa kumAR ,(987) 654-3210,MARK@EXAMPLE.COM,banglore,
+78,  sara khan,,,Chennai,15-07-2024
+79,mArK lee,,,Delhi,08/21/2024
+80,  sara khan,+91 98765 43210,,banglore,
+81, JOHN  smith, 9876543210 ,invalid-email,Bengaluru,12/05/2024
+82,mArK lee, 9876543210 ,priya@example.com,chenai,2024-06-15
+83,mArK lee,(987) 654-3210,invalid-email,mumbai,15-07-2024
+84,  aNNa kumAR ,+91 98765 43210,priya@example.com,Chennai,15-07-2024
+85, JOHN  smith, 9876543210 ,invalid-email,mumbai,12/05/2024
+86,mArK lee, 9876543210 ,invalid-email,mumbai,2024-06-15
+87, JOHN  smith, 9876543210 ,,Bengaluru,15-07-2024
+88,mArK lee,+91 98765 43210,priya@example.com,banglore,12/05/2024
+89,Priya   Devi,(987) 654-3210,priya@example.com,Madras,08/21/2024
+90,mArK lee,(987) 654-3210,MARK@EXAMPLE.COM,banglore,
+91,  sara khan,98765-43210,,chenai,12/05/2024
+92, JOHN  smith,(987) 654-3210, TEST@EXAMPLE.COM ,banglore,15-07-2024
+93,  aNNa kumAR ,+91 98765 43210,priya@example.com,Delhi,2024-06-15
+94,mArK lee,98765-43210,MARK@EXAMPLE.COM,Chennai,
+95,  sara khan,,MARK@EXAMPLE.COM,mumbai,15-07-2024
+96,  aNNa kumAR ,98765-43210, TEST@EXAMPLE.COM ,Delhi,2024-06-15
+97,mArK lee,(987) 654-3210,priya@example.com,chenai,12/05/2024
+98,Priya   Devi,(987) 654-3210,,Delhi,2024-06-15
+99,  aNNa kumAR ,98765-43210, TEST@EXAMPLE.COM ,Bengaluru,12/05/2024
+100,Priya   Devi,,MARK@EXAMPLE.COM,banglore,
+101, JOHN  smith,(987) 654-3210,,mumbai,2024-06-15
+102,  aNNa kumAR ,+91 98765 43210,priya@example.com,chenai,2024-06-15
+103, JOHN  smith,98765-43210,priya@example.com,Madras,2024-06-15
+104,Priya   Devi, 9876543210 ,,mumbai,2024-06-15
+105,Priya   Devi,98765-43210, TEST@EXAMPLE.COM ,banglore,12/05/2024
+106,  aNNa kumAR ,(987) 654-3210,,Madras,2024-06-15
+107,  sara khan, 9876543210 ,invalid-email,Bengaluru,12/05/2024
+108,mArK lee, 9876543210 ,,Delhi,08/21/2024
+109,  sara khan,98765-43210,invalid-email,Chennai,15-07-2024
+110, JOHN  smith,+91 98765 43210,MARK@EXAMPLE.COM,banglore,12/05/2024
+111, JOHN  smith,(987) 654-3210, TEST@EXAMPLE.COM ,mumbai,15-07-2024
+112,mArK lee,+91 98765 43210, TEST@EXAMPLE.COM ,chenai,08/21/2024
+113,  sara khan,98765-43210,,Chennai,15-07-2024
+114,  aNNa kumAR , 9876543210 ,invalid-email,Chennai,15-07-2024
+115,mArK lee,(987) 654-3210,priya@example.com,banglore,15-07-2024
+116,  sara khan,98765-43210,invalid-email,chenai,15-07-2024
+117, JOHN  smith,98765-43210,invalid-email,chenai,15-07-2024
+118,mArK lee,(987) 654-3210,MARK@EXAMPLE.COM,banglore,
+119, JOHN  smith,+91 98765 43210,,Delhi,12/05/2024
+120,  aNNa kumAR ,98765-43210, TEST@EXAMPLE.COM ,Chennai,08/21/2024
